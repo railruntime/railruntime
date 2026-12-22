@@ -4,7 +4,7 @@
 
 RailRuntime is a local-first model railroad ecosystem in development. Our first goal is a browser-based roster that runs on your home server without connected trains. Eventually, a simulated coal shortage could generate a real switching job on your layout.
 
-**Planning and early development.** The first physical reference is vintage Lionel equipment on O-scale three-rail track. No build is ready for operation. Open-source licensing awaits founder approval.
+**Planning and early development.** The first physical reference is vintage Lionel equipment on O-scale three-rail track. No build is ready for operation.
 
 Read the [project roadmap](ROADMAP.md), [system proposal](https://github.com/railruntime/architecture/blob/main/SYSTEM_CONTEXT.md) and [contribution guide](https://github.com/railruntime/.github/blob/main/CONTRIBUTING.md).
 
@@ -26,3 +26,9 @@ Each repository can be cloned independently. Start with the [server roadmap](htt
 | [hardware](https://github.com/railruntime/hardware) | Electrical and mechanical designs and measurements |
 | [server](https://github.com/railruntime/server) | Local management, dashboard and economy |
 | [docs](https://github.com/railruntime/docs) | User guides and reference layouts |
+
+## License
+
+[![License: CC-BY-SA-4.0](https://img.shields.io/badge/license-CC--BY--SA--4.0-blue.svg)](LICENSE)
+
+Original documentation and community materials are licensed under [CC BY-SA 4.0](LICENSE). Credit RailRuntime contributors, link the source and license, and indicate changes. Share adaptations under the same terms or a compatible license. Third-party materials retain their own terms. See the [brand policy](https://github.com/railruntime/branding/blob/main/BRAND_USAGE.md) for names and marks.
